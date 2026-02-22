@@ -1,0 +1,4 @@
+"id","code","discount_type","discount_value","min_purchase","start_date","expiry_date","status","image","created_at"
+"5","ayan001","percentage","20.00","0.00","2026-10-16","2027-03-19","1","coupon_692a511741c51.png","2025-11-29 07:19:11"
+"4","new1","fixed","1000.00","67.00","2026-09-22","2027-08-15","1","coupon_6929db5f27a80.png","2025-11-28 22:56:55"
+"6","me205","fixed","2000.00","0.00","2025-11-30","2025-12-03","1","coupon_692c65cbddc63.jpg","2025-11-29 20:36:13"

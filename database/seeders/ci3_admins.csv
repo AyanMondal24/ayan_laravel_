@@ -1,0 +1,3 @@
+"id","fname","lname","email","phone","password","image","created_at","updated_at","deleted_at"
+"4","Admin","123","admin@gmail.com","7856985478","$2y$10$iGty.02hA5s5lbyfLQRym.v2inR7TZTSxlCrfdXkq4EnQDz8uZ76u","img_20251216_214736_69418620f13de.png","2025-12-16 21:47:37","2025-12-16 21:47:37","0000-00-00 00:00:00"
+"5","admin","001","admin001@gmail.com","8697669081","$2y$10$i9qDlvUKMKtuMdJtqS9oBOqrAYrkPEYDUsxDZ6TtU0EHEgIqxHtwq","img_20251217_000811_6941a71352ecd.jpeg","2025-12-17 00:08:11","2025-12-17 00:08:11","0000-00-00 00:00:00"
